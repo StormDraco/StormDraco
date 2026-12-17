@@ -4,6 +4,7 @@
 
 [![Website](https://img.shields.io/badge/sonupraj.com.np-000000?style=flat&logo=googlechrome&logoColor=white)](https://sonupraj.com.np)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jogethwa.sonup@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sonup-raj-chaudhary/)
 
 ## What I'm building
 
